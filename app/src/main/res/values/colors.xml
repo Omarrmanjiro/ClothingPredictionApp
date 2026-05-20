@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Refined light palette: ink + warm neutrals -->
+    <color name="md_theme_light_primary">#3D2C5C</color>
+    <color name="md_theme_light_primary_variant">#2A1D42</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_secondary">#6B5B7A</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_background">#F8F6FA</color>
+    <color name="md_theme_light_onBackground">#1C1B1F</color>
+    <color name="md_theme_light_surface">#FFFCFF</color>
+    <color name="md_theme_light_onSurface">#1C1B1F</color>
+    <color name="md_theme_light_surfaceVariant">#E8E0F0</color>
+    <color name="md_theme_light_onSurfaceVariant">#4A4458</color>
+    <color name="md_theme_light_error">#B3261E</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+
+    <!-- Login screen: Dark Navy + Light Gold palette -->
+    <color name="login_navy_dark">#0A1628</color>
+    <color name="login_navy_mid">#112244</color>
+    <color name="login_navy_card">#0D1E3A</color>
+    <color name="login_gold">#C9A84C</color>
+    <color name="login_gold_light">#E8CC80</color>
+    <color name="login_gold_pale">#F5E6B8</color>
+    <color name="login_gold_on_btn">#0A1628</color>
+    <color name="login_white_soft">#EAF0FF</color>
+    <color name="login_text_muted">#8A9BBD</color>
+
+    <color name="open_green">#1B5E20</color>
+    <color name="closed_red">#C62828</color>
+    <color name="rating_star">#B8860B</color>
+    <color name="scrim_gradient_start">#00000000</color>
+    <color name="scrim_gradient_end">#66000000</color>
+</resources>

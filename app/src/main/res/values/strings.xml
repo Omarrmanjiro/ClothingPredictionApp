@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">AI Clothing Finder</string>
+
+    <string name="main_title">Scan an item</string>
+    <string name="main_subtitle">Choose a photo, then analyze to detect the garment.</string>
+    <string name="main_preview_content_description">Photo of clothing to analyze</string>
+    <string name="main_gallery">Gallery</string>
+    <string name="main_camera">Camera</string>
+    <string name="main_analyze">Analyze image</string>
+    <string name="main_analyzing">Analyzing…</string>
+
+    <string name="result_title">Result</string>
+    <string name="result_image_content_description">Scanned clothing item</string>
+    <string name="result_label_detected">Detected item</string>
+    <string name="result_details_heading">Details</string>
+    <string name="result_confidence">Confidence: %.2f%%</string>
+    <string name="result_category">Category: %s</string>
+    <string name="result_color">Approx. color: %s</string>
+    <string name="result_season">Season: %s</string>
+    <string name="result_material">Material: %s</string>
+    <string name="result_gender">Gender: %s</string>
+    <string name="result_style">Style: %s</string>
+    <string name="result_description_heading">✨ AI Stylist Says</string>
+    <string name="result_occasion_heading">🎯 Best occasions for this item</string>
+    <string name="result_prediction_failed">Prediction failed</string>
+    <string name="result_confidence_zero">Confidence: 0%%</string>
+
+    <string name="result_retry">Back</string>
+    <string name="result_new_scan">New scan</string>
+    <string name="result_find_stores">Find clothing stores nearby</string>
+    <string name="result_find_stores_cd">Search for nearby clothing stores</string>
+    <string name="result_map_cd">Map of nearby stores</string>
+
+    <string name="result_stores_heading">Clothing stores near you · %s</string>
+    <string name="result_stores_heading_fallback">Clothing stores near you</string>
+    <string name="result_stores_empty">No clothing stores found nearby. Try again in another area.</string>
+    <string name="result_stores_searching">Searching near %1$.4f, %2$.4f…</string>
+
+    <string name="result_products_heading">Similar picks (supported brands)</string>
+    <string name="result_products_empty">No brand matches for product ideas in this list.</string>
+
+    <string name="store_directions">Directions</string>
+    <string name="store_directions_cd">Open directions to this store</string>
+    <string name="store_open">Open</string>
+    <string name="store_closed">Closed</string>
+
+    <string name="product_view_cd">Open product link</string>
+    
+    <!-- Login -->
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Sign in to sync your clothing history and favorites.</string>
+    <string name="login_google_button">Continue with Google</string>
+    <string name="login_error">Authentication failed. Please try again.</string>
+    <string name="menu_logout">Log out</string>
+</resources>

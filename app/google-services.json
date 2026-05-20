@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "823419755835",
+    "project_id": "prediction-app-627ec",
+    "storage_bucket": "prediction-app-627ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:823419755835:android:bb80adb9722b78957eab1e",
+        "android_client_info": {
+          "package_name": "com.emsi.clothing_prediction_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "823419755835-ql8gst2qk21prnh9ohr5a1nuq3aelpnb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuS_vXix1lVCQyCIFcTLl2X4rgHWWhcl0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "823419755835-ql8gst2qk21prnh9ohr5a1nuq3aelpnb.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
